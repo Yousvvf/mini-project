@@ -66,20 +66,13 @@ int main()
         printf("echec \n");
     }
 
-    printf(" === rapport final === \n");
-    printf("matiere 1 : %.2f\n", M1);
-    printf("matiere 2 : %.2f\n", M2);
-    printf("matiere 3 : %.2f\n", M3);
-    printf("matiere 4 : %.2f\n", M4);
-    printf("matiere 5 : %.2f\n", M5);
-
     if (moyenne >= 50)
     {
-        printf("reussi \n");
+        printf(" l'etudiant reussi \n");
     }
     else
     {
-        printf("echoue \n");
+        printf("l'etudiant echoue \n");
     }
 
     return 0;
